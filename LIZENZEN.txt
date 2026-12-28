@@ -1,6 +1,6 @@
-NovaTv verwendet diese Bibliotheken. Alle stehen unter der Apache License 2.0:
+Nova TV verwendet diese Bibliotheken. Alle stehen unter der Apache License 2.0:
 
-- AndroidX Media3 (ExoPlayer), AndroidX Annotation, Concurrent und ExifInterface: The Android Open Source Project
+- AndroidX Media3 (ExoPlayer), AndroidX Annotation, Concurrent, ExifInterface, ProfileInstaller und Startup: The Android Open Source Project
 - Kotlin und kotlinx.coroutines: JetBrains s.r.o. und Mitwirkende
 - Gson und Guava: Google Inc.
 
